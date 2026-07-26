@@ -1,0 +1,28 @@
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+backend/uploads/
+backend/reports/
+models/
+# Secrets
+.env
+.env.*
+
+# Trained models and datasets
+backend/models/deployment_models/
+data/
+*.ckpt
+
+# Runtime-generated files
+backend/uploads/
+backend/reports/
+__pycache__/
+*.pyc
+node_modules/
+dist/
